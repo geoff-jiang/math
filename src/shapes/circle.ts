@@ -10,7 +10,7 @@ export type Circle = { center: Vec2; radius: number };
  * @returns A new circle.
  */
 export function create(): Circle {
-    return { center: [0, 0], radius: 1 };
+    return { center: [0, 0], radius: 2 };
 }
 
 /**
